@@ -40,8 +40,7 @@ The tool-output images below preserve the key lines from the actual command runs
 
 <div align="center">
 
-/Users/macbookm1/Downloads/Code-Review-Tools-and-Findings/images/django-deployment-check-output.png
-
+<img width="1600" height="530" alt="django-deployment-check-output" src="https://github.com/user-attachments/assets/3f4b6690-303c-42c4-b96d-d97546ebca60" />
 _Figure 9.1 Selected output from Django’s production deployment checks._
 
 </div>
@@ -103,8 +102,7 @@ Ruff’s `I001` rule reported five import blocks that need standard grouping and
 
 <div align="center">
 
-/Users/macbookm1/Downloads/Code-Review-Tools-and-Findings/images/ruff-i001-output.png
-
+<img width="1600" height="440" alt="ruff-i001-output" src="https://github.com/user-attachments/assets/22001ee0-ce50-48d9-8c0b-dfaa1168b6ad" />
 _Figure 9.2 Selected Ruff CLI output showing all five I001 findings._
 
 </div>
